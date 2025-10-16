@@ -9,7 +9,7 @@
 ---
 
 ## 🚀 Live Demo  
-🔗 [View Demo](#) 
+🔗 [View Demo](https://mind-space-project-rho.vercel.app/) 
 
 ---
 
